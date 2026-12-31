@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://coolwg-dev.github.io/sitemap.xml

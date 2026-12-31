@@ -12,25 +12,33 @@
       name="keywords"
       content="backend, framework, web, architecture"
     />
-    <meta
-      property="og:image"
-      content="/assets/blog/choosing-frontend-cover.jpg"
-    />
+    <link rel="canonical" href="https://coolwg-dev.github.io/blog/backend-frameworkcn/" />
     <link rel="stylesheet" href="/assets/styles.css" />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <main class="container mx-auto px-4 py-12 prose max-w-3xl">
-      <header class="mb-8">
-        <h1 class="text-4xl font-bold mb-4">
-          选择后端框架：实用评估标准与架构权衡
-        </h1>
-        <p class="text-gray-500 text-sm">
-          📅 2026-04-01
-        </p>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href="/">coolwg-dev</a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="/#work">Work</a>
+          <a href="/blog/">Writing</a>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    
+    <main id="main" class="post">
+      <p class="crumbs"><a href="/blog/">← All writing</a></p>
+      <header class="post-header">
+        <h1>选择后端框架：实用评估标准与架构权衡</h1>
+        <p class="post-meta">2026-04-01 · 简体中文</p>
       </header>
 
-      <article class="prose prose-slate max-w-none">
+      <article class="prose">
         <h2>第一部分 — 把问题框定清楚</h2>
         <p>
           选择后端框架本质上是架构决策，而不是单纯的“换个工具”。它会影响你如何划分领域、组织服务、处理失败以及在数年时间内如何扩展与轮换团队。像 Eric Evans 在领域驱动设计中讨论的那样，良好的边界划分与模型往往比具体技术潮流更加关键；Martin Fowler 在企业应用架构模式中的许多案例也表明，架构风格与演进路径比短期性能指标更能决定系统寿命。一套合适的后端框架，应该让你偏好的架构风格变得自然易行，而不是被动接受框架默认的形状。
@@ -153,10 +161,18 @@
           不存在“放之四海而皆准”的后端框架，只有更贴近或更偏离你约束条件的技术选型。通过先澄清上下文，再沿着稳定维度评估候选方案，并把框架与常见项目原型建立映射，你可以做出更稳健、可解释的决定。接下来，领域建模质量、测试纪律与运维实践，往往比热门框架之间的细微差异更决定系统的寿命与团队的幸福感。
         </p>
       </article>
-
-      <p class="mt-12">
-        <a href="/blog" class="text-blue-600 hover:text-blue-800">← 返回博客列表</a>
-      </p>
     </main>
+  
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 coolwg-dev</p>
+        <nav aria-label="Elsewhere">
+          <a href="https://www.linkedin.com/in/colman-wong-396721231/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>

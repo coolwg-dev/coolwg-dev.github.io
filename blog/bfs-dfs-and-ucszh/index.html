@@ -1,5 +1,23 @@
-<!DOCTYPE html><html lang="zh-HK"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BFS、DFS 與 UCS：搜尋演算法的實務比較</title><meta name="description" content="面向工程實務，對比介紹 BFS、DFS 與統一成本搜尋（UCS），說明如何建模問題以及何時選用各種演算法。"><meta name="keywords" content="search algorithms, BFS, DFS, UCS, graph search, artificial intelligence"><link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>  <main class="container mx-auto px-4 py-12 prose max-w-3xl"> <header class="mb-8"> <h1 class="text-4xl font-bold mb-4">BFS、DFS 與 UCS：搜尋演算法的實務比較</h1> <p class="text-gray-500 text-sm">
-📅 2026-04-01 </p> </header> <article class="prose prose-slate max-w-none"> 
+<!DOCTYPE html><html lang="zh-HK"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BFS、DFS 與 UCS：搜尋演算法的實務比較</title><meta name="description" content="面向工程實務，對比介紹 BFS、DFS 與統一成本搜尋（UCS），說明如何建模問題以及何時選用各種演算法。"><meta name="keywords" content="search algorithms, BFS, DFS, UCS, graph search, artificial intelligence"><link rel="canonical" href="https://coolwg-dev.github.io/blog/bfs-dfs-and-ucszh/" />
+    <link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href="/">coolwg-dev</a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="/#work">Work</a>
+          <a href="/blog/">Writing</a>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+      <main id="main" class="post"> <p class="crumbs"><a href="/blog/">← All writing</a></p>
+      <header class="post-header">
+        <h1>BFS、DFS 與 UCS：搜尋演算法的實務比較</h1>
+        <p class="post-meta">2026-04-01 · 繁體中文</p>
+      </header> <article class="prose"> 
 <h2>一、為什麼搜尋演算法重要</h2>
 
 <p>在許多電腦科學情境中，問題都可以抽象為「搜尋」：在滿足約束與成本條件的前提下，從起始狀態找到一條通往目標狀態的路徑。Stuart Russell 與 Peter Norvig 的《Artificial Intelligence: A Modern Approach》一書，將這類問題統一建模為圖搜尋，並給出一整套系統化的演算法。其中，廣度優先搜尋（BFS）、深度優先搜尋（DFS）與統一成本搜尋（UCS）是最基礎也最常見的三種，你可以把它們理解為在同一條搜尋邊界上，採用了不同的「下一個節點選擇策略」。</p>
@@ -78,5 +96,17 @@
 </ul>
 
 <p>只要你能把問題清楚地建模為狀態、動作、成本與目標，並掌握這三種演算法各自的保證與限制，通常就能快速縮小候選範圍，並用具體的取捨向團隊解釋為什麼選擇某種搜尋策略。</p>
- </article> <p class="mt-12"> <a href="/blog" class="text-blue-600 hover:text-blue-800">
-← 返回博客列表</a> </p> </main>  </body></html>
+ </article>
+    </main>  
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 coolwg-dev</p>
+        <nav aria-label="Elsewhere">
+          <a href="https://www.linkedin.com/in/colman-wong-396721231/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body></html>

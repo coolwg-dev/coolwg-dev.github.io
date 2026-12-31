@@ -1,5 +1,23 @@
-<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BFS、DFS 与 UCS：搜索算法的实用对比（简体中文）</title><meta name="description" content="面向工程实践，对比介绍 BFS、DFS 和统一代价搜索（UCS），说明如何建模问题以及何时选择哪种算法。"><meta name="keywords" content="search algorithms, BFS, DFS, UCS, graph search, artificial intelligence"><link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>  <main class="container mx-auto px-4 py-12 prose max-w-3xl"> <header class="mb-8"> <h1 class="text-4xl font-bold mb-4">BFS、DFS 与 UCS：搜索算法的实用对比（简体中文）</h1> <p class="text-gray-500 text-sm">
-📅 2026-04-01 </p> </header> <article class="prose prose-slate max-w-none"> 
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BFS、DFS 与 UCS：搜索算法的实用对比（简体中文）</title><meta name="description" content="面向工程实践，对比介绍 BFS、DFS 和统一代价搜索（UCS），说明如何建模问题以及何时选择哪种算法。"><meta name="keywords" content="search algorithms, BFS, DFS, UCS, graph search, artificial intelligence"><link rel="canonical" href="https://coolwg-dev.github.io/blog/bfs-dfs-and-ucscn/" />
+    <link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href="/">coolwg-dev</a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="/#work">Work</a>
+          <a href="/blog/">Writing</a>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+      <main id="main" class="post"> <p class="crumbs"><a href="/blog/">← All writing</a></p>
+      <header class="post-header">
+        <h1>BFS、DFS 与 UCS：搜索算法的实用对比（简体中文）</h1>
+        <p class="post-meta">2026-04-01 · 简体中文</p>
+      </header> <article class="prose"> 
 <h2>一、为什么搜索算法重要</h2>
 
 <p>在计算机科学的许多场景中，问题都可以抽象为“搜索”：在满足约束和代价条件的前提下，从起始状态找到一条到达目标状态的路径。Stuart Russell 与 Peter Norvig 的《Artificial Intelligence: A Modern Approach》等经典教材，将这类问题统一建模为图搜索，并给出了系统的算法家族。其中，广度优先搜索（BFS）、深度优先搜索（DFS）和统一代价搜索（UCS）是最基础也最常用的三种，你可以把它们理解为在同一条搜索边界上采用了不同的“下一个节点选择策略”。</p>
@@ -78,5 +96,17 @@
 </ul>
 
 <p>只要你能把问题清晰地建模为状态、动作、代价和目标，并掌握这三种算法各自的保证与限制，通常就可以快速缩小可选范围，并用具体的权衡向合作者解释为何选择某种搜索策略。</p>
- </article> <p class="mt-12"> <a href="/blog" class="text-blue-600 hover:text-blue-800">
-← 返回博客列表</a> </p> </main>  </body></html>
+ </article>
+    </main>  
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 coolwg-dev</p>
+        <nav aria-label="Elsewhere">
+          <a href="https://www.linkedin.com/in/colman-wong-396721231/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body></html>

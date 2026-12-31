@@ -1,5 +1,24 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Comparing Searching Algorithms: Trade-offs and Practical Guidance</title><meta name="description" content="A structured comparison of common searching algorithms, their time complexity, and when to use each in practice."><meta name="keywords" content="searching algorithms, binary search, linear search, algorithm complexity"><meta property="og:image" content="/assets/blog/choosing-frontend-cover.jpg"><link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>  <main class="container mx-auto px-4 py-12 prose max-w-3xl"> <header class="mb-8"> <h1 class="text-4xl font-bold mb-4">Comparing Searching Algorithms: Trade-offs and Practical Guidance</h1> <p class="text-gray-500 text-sm">
-📅 2026-04-01 </p> </header> <article class="prose prose-slate max-w-none"> 
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Comparing Searching Algorithms: Trade-offs and Practical Guidance</title><meta name="description" content="A structured comparison of common searching algorithms, their time complexity, and when to use each in practice."><meta name="keywords" content="searching algorithms, binary search, linear search, algorithm complexity">
+    <link rel="canonical" href="https://coolwg-dev.github.io/blog/compare-searching-algorithmsen/" />
+    <link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href="/">coolwg-dev</a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="/#work">Work</a>
+          <a href="/blog/">Writing</a>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+      <main id="main" class="post"> <p class="crumbs"><a href="/blog/">← All writing</a></p>
+      <header class="post-header">
+        <h1>Comparing Searching Algorithms: Trade-offs and Practical Guidance</h1>
+        <p class="post-meta">2026-04-01 · English</p>
+      </header> <article class="prose"> 
 <h2>Part 1 — What problem are we solving?</h2>
 
 <p>At a high level, searching means answering the question “Does this collection contain a given key, and if so, where?”. In practice, the answer depends strongly on how the data is stored: a small unsorted list in memory behaves very differently from a sorted array on disk or a hash index in a database. Classic treatments of searching and sorting, such as Donald Knuth&#39;s <em>The Art of Computer Programming, Volume 3: Sorting and Searching</em>, Cormen–Leiserson–Rivest–Stein&#39;s <em>Introduction to Algorithms</em>, and Sedgewick &amp; Wayne&#39;s <em>Algorithms</em>, emphasize modelling assumptions before choosing an algorithm. Those assumptions include whether the collection is sorted, how expensive comparisons are, whether you can afford extra memory, and how often the data changes.</p>
@@ -41,4 +60,17 @@
 </ul>
 
 <p>By grounding your decisions in both algorithmic analysis and measurement, you can choose searching strategies that remain simple where possible and scale gracefully when necessary.</p>
- </article> <p class="mt-12"> <a href="/blog" class="text-blue-600 hover:text-blue-800">← 返回博客列表</a> </p> </main>  </body></html>
+ </article>
+    </main>  
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 coolwg-dev</p>
+        <nav aria-label="Elsewhere">
+          <a href="https://www.linkedin.com/in/colman-wong-396721231/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body></html>

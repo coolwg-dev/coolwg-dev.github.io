@@ -1,5 +1,24 @@
-<!DOCTYPE html><html lang="zh-HK"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>比較常見搜尋演算法：取捨與實務指南</title><meta name="description" content="結構化比較線性搜尋、二分搜尋等常見演算法的時間複雜度與適用情境。"><meta name="keywords" content="搜尋演算法, 二分搜尋, 線性搜尋, 演算法複雜度"><meta property="og:image" content="/assets/blog/choosing-frontend-cover.jpg"><link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>  <main class="container mx-auto px-4 py-12 prose max-w-3xl"> <header class="mb-8"> <h1 class="text-4xl font-bold mb-4">比較常見搜尋演算法：取捨與實務指南</h1> <p class="text-gray-500 text-sm">
-📅 2026-04-01 </p> </header> <article class="prose prose-slate max-w-none"> 
+<!DOCTYPE html><html lang="zh-HK"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>比較常見搜尋演算法：取捨與實務指南</title><meta name="description" content="結構化比較線性搜尋、二分搜尋等常見演算法的時間複雜度與適用情境。"><meta name="keywords" content="搜尋演算法, 二分搜尋, 線性搜尋, 演算法複雜度">
+    <link rel="canonical" href="https://coolwg-dev.github.io/blog/compare-searching-algorithmszh/" />
+    <link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href="/">coolwg-dev</a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="/#work">Work</a>
+          <a href="/blog/">Writing</a>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+      <main id="main" class="post"> <p class="crumbs"><a href="/blog/">← All writing</a></p>
+      <header class="post-header">
+        <h1>比較常見搜尋演算法：取捨與實務指南</h1>
+        <p class="post-meta">2026-04-01 · 繁體中文</p>
+      </header> <article class="prose"> 
 <h2>第一部分 —— 我們要解決的「搜尋問題」是什麼？</h2>
 
 <p>從抽象角度來看，搜尋就是回答「這批資料裡是否包含某個給定鍵？如果有，它在哪裡？」這樣的問題。在工程實務中，答案高度依賴資料的儲存方式：記憶體中的小型未排序清單、磁碟上的排序陣列，以及資料庫中的雜湊索引，行為都不一樣。Donald Knuth 的《The Art of Computer Programming, Volume 3: Sorting and Searching》、Cormen、Leiserson、Rivest、Stein 合著的《Introduction to Algorithms》，以及 Sedgewick 與 Wayne 的《Algorithms》等經典著作，都強調在選擇演算法前先把模型假設講清楚——資料是否有序、一次比較的成本多大、能否使用額外記憶體，以及資料更新是否頻繁。</p>
@@ -41,4 +60,17 @@
 </ul>
 
 <p>透過同時參考演算法理論與實測結果，你可以在「能簡單就簡單」與「需要擴充時依然穩健」之間，找到合適的搜尋策略。</p>
- </article> <p class="mt-12"> <a href="/blog" class="text-blue-600 hover:text-blue-800">← 返回博客列表</a> </p> </main>  </body></html>
+ </article>
+    </main>  
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 coolwg-dev</p>
+        <nav aria-label="Elsewhere">
+          <a href="https://www.linkedin.com/in/colman-wong-396721231/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body></html>
