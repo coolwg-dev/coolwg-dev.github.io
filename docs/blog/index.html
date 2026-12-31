@@ -1,948 +1,281 @@
 <!DOCTYPE html>
-<html lang="zh-HK">
+<html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>博客 - 10教育活動回顧與教育資訊</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Writing — coolwg-dev</title>
     <meta
       name="description"
-      content="瀏覽10教育的最新文章與活動回顧，包含教學與教育資源。共16篇文章，持續更新。"
+      content="Notes on frontend and backend choices, algorithms, systems, security, AI evaluation, and financial modelling. Every post is published in English, Traditional Chinese, Simplified Chinese, and Spanish."
     />
-    <meta
-      name="keywords"
-      content="10教育博客, 教育文章, STEM 教學, 活動回顧"
-    />
-    <meta
-      property="og:image"
-      content="/assets/images/og/blog-overview.jpg"
-    />
+    <link rel="canonical" href="https://coolwg-dev.github.io/blog/" />
     <link rel="stylesheet" href="/assets/styles.css" />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <main class="news-listing">
-      <header class="relative text-white py-16 overflow-hidden">
-        <div class="absolute inset-0">
-          <div class="absolute inset-0 bg-black bg-opacity-50"></div>
-        </div>
-        <div class="relative container mx-auto px-4">
-          <div class="max-w-4xl mx-auto text-center">
-            <h1 class="text-5xl font-bold mb-6">博客</h1>
-            <p class="text-xl opacity-90 mb-8">
-              瀏覽10教育的文章、教案與活動回顧
-            </p>
-            <div class="text-sm opacity-80">共 16 篇文章</div>
-          </div>
-        </div>
-      </header>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-      <section class="py-16">
-        <div class="container mx-auto px-4">
-          <div class="max-w-6xl mx-auto">
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <!-- Chinese (Simplified, cn) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="cn"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
-                  >
-                    <a
-                      href="/blog/choosing-your-frontend-languagecn"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      选择前端语言：实用与分析指南（中文）
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    第一部分 — 引言 在 Web 工程实践中，选择前端语言常常是一个涉及多重权衡的决策，涵盖性能、开发者能力、生态维护成本与无障碍合规等方面。这个决策超越了语言语法本身，延伸到工具链、构建产物、运行时表现以及与后端或第三方系统的互操作性。随着浏览器技术与社区工具的演进，以往的经验法则也需要用新的度量与数据来校验，因此现代决策应同时考虑运行时性能、开发效率和可访问性等多个维度。本文基于权威来源（如…
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 20/2/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >frontend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >language</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/choosing-your-frontend-languagecn"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href="/">coolwg-dev</a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="/#work">Work</a>
+          <a href="/blog/">Writing</a>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
 
-              <!-- English -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="en"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
-                  >
-                    <a
-                      href="/blog/choosing-your-frontend-languageen"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      Choosing Your Frontend Language: A Practical and Analytical
-                      Guide
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    Part 1 — Introduction Choosing a frontend language is a
-                    recurring decision in web engineering that intersects
-                    technical constraints, team skills, and long term
-                    maintenance. The decision is not merely…
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 20/2/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >frontend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >language</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/choosing-your-frontend-languageen"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+    <main id="main">
+      <div class="wrap">
+        <section class="page-head">
+          <h1>Writing</h1>
+          <p class="lede">
+            Notes on engineering choices, algorithms, systems, security, AI
+            evaluation, and financial modelling. Titles link to the English
+            version of each series; every series is also published in
+            Traditional Chinese, Simplified Chinese, and Spanish.
+          </p>
+        </section>
 
-              <!-- Spanish -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="es"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
+        <section aria-labelledby="group-frontend">
+          <h2 class="group-label" id="group-frontend">Frontend</h2>
+          <ul class="index-list">
+            <li class="index-row">
+              <div class="row-top">
+                <h3>
+                  <a href="/blog/choosing-your-frontend-languageen/"
+                    >Choosing a frontend language</a
                   >
-                    <a
-                      href="/blog/choosing-your-frontend-languagees"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      Elegir tu lenguaje de frontend: Guía práctica y analítica
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    Parte 1 — Introducción Elegir un lenguaje frontend es una
-                    decisión recurrente en la ingeniería web que combina
-                    restricciones técnicas, capacidades del equipo y costes de
-                    mantenimiento a largo plazo.…
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 20/2/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >frontend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >language</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/choosing-your-frontend-languagees"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+                </h3>
+              </div>
+              <p class="row-desc">
+                A comparative, evidence-informed look at selecting a frontend
+                language for web projects — from plain JavaScript to TypeScript
+                and compile-to-JS options.
+              </p>
+              <p class="row-meta">
+                <span>2026-02-20</span>
+                <a href="/blog/choosing-your-frontend-languagezh/">繁體</a>
+                <a href="/blog/choosing-your-frontend-languagecn/">简体</a>
+                <a href="/blog/choosing-your-frontend-languagees/">ES</a>
+              </p>
+            </li>
 
-              <!-- Chinese (Traditional, zh) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="zh"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                  
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
+            <li class="index-row">
+              <div class="row-top">
+                <h3>
+                  <a href="/blog/frontend-js-frameworken/"
+                    >Choosing a frontend JavaScript framework</a
                   >
-                    <a
-                      href="/blog/choosing-your-frontend-languagezh"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      选择前端语言：实践与分析指南
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    第一部分 — 引言 选择前端语言是 Web 工程中反复出现的决策，涉及技术约束、团队能力以及长期维护成本等多方面因素。这个决策不仅仅关乎语法风格，更与生态系统、构建与调试工具、运行时性能特性以及与后端或第三方组件的互操作性密切相关。随着浏览器引擎与开发工具的发展，关于最佳实践的指导也在不断演进，因此当代评估需要同时考虑运行时性能、开发效率和无障碍性等维度。本文汇集了来自权威来源（例如…
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 20/2/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >frontend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >language</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/choosing-your-frontend-languagezh"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+                </h3>
+              </div>
+              <p class="row-desc">
+                How to weigh React, Vue, Svelte, and Angular — and when plain
+                JavaScript is enough.
+              </p>
+              <p class="row-meta">
+                <span>2026-04-01</span>
+                <a href="/blog/frontend-js-frameworkzh/">繁體</a>
+                <a href="/blog/frontend-js-frameworkcn/">简体</a>
+                <a href="/blog/frontend-js-frameworkes/">ES</a>
+              </p>
+            </li>
+          </ul>
 
-              <!-- Financial modelling (Chinese Simplified, cn) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="cn"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
+          <h2 class="group-label" id="group-backend">Backend</h2>
+          <ul class="index-list">
+            <li class="index-row">
+              <div class="row-top">
+                <h3>
+                  <a href="/blog/backend-frameworken/"
+                    >Choosing a backend framework</a
                   >
-                    <a
-                      href="/blog/introduction-to-financial-modellingcn"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      财务建模入门：概念、结构与实践
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    一篇结构清晰的财务建模入门文章，讲解如何搭建电子表格模型、避免常见错误，并把数字真正连接到决策。
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >finance</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >modelling</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/introduction-to-financial-modellingcn"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+                </h3>
+              </div>
+              <p class="row-desc">
+                A practical guide to choosing a backend framework: language and
+                ecosystem, performance, operations, and team constraints.
+              </p>
+              <p class="row-meta">
+                <span>2026-04-01</span>
+                <a href="/blog/backend-frameworkzh/">繁體</a>
+                <a href="/blog/backend-frameworkcn/">简体</a>
+                <a href="/blog/backend-frameworkes/">ES</a>
+              </p>
+            </li>
+          </ul>
 
-              <!-- Financial modelling (English) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="en"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
+          <h2 class="group-label" id="group-algorithms">Algorithms</h2>
+          <ul class="index-list">
+            <li class="index-row">
+              <div class="row-top">
+                <h3>
+                  <a href="/blog/compare-sorting-algorithmsen/"
+                    >Comparing sorting algorithms</a
                   >
-                    <a
-                      href="/blog/introduction-to-financial-modellingen"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      Introduction to Financial Modelling: Concepts, Structure, and Practice
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    A structured introduction to financial modelling: how to design spreadsheet models, avoid common errors, and connect numbers to real decisions.
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >finance</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >modelling</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/introduction-to-financial-modellingen"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+                </h3>
+              </div>
+              <p class="row-desc">
+                Time complexity, memory use, stability — and when to reach for
+                each algorithm in real projects.
+              </p>
+              <p class="row-meta">
+                <span>2026-04-01</span>
+                <a href="/blog/compare-sorting-algorithmszh/">繁體</a>
+                <a href="/blog/compare-sorting-algorithmscn/">简体</a>
+                <a href="/blog/compare-sorting-algorithmses/">ES</a>
+              </p>
+            </li>
 
-              <!-- Financial modelling (Spanish) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="es"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
+            <li class="index-row">
+              <div class="row-top">
+                <h3>
+                  <a href="/blog/compare-searching-algorithmsen/"
+                    >Comparing searching algorithms</a
                   >
-                    <a
-                      href="/blog/introduction-to-financial-modellinges"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      Introducción al modelado financiero: conceptos, estructura y práctica
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    Introducción estructurada al modelado financiero: cómo diseñar modelos en hoja de cálculo, evitar errores frecuentes y vincular los números con decisiones reales.
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >finance</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >modelling</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/introduction-to-financial-modellinges"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+                </h3>
+              </div>
+              <p class="row-desc">
+                A structured comparison of common searching algorithms, their
+                time complexity, and when to use each.
+              </p>
+              <p class="row-meta">
+                <span>2026-04-01</span>
+                <a href="/blog/compare-searching-algorithmszh/">繁體</a>
+                <a href="/blog/compare-searching-algorithmscn/">简体</a>
+                <a href="/blog/compare-searching-algorithmses/">ES</a>
+              </p>
+            </li>
 
-              <!-- Financial modelling (Chinese Traditional, zh) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="zh"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
-                  >
-                    <a
-                      href="/blog/introduction-to-financial-modellingzh"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      財務建模入門：概念、結構與實務
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    一篇結構清晰的財務建模入門文章，說明如何設計試算表模型、避免常見錯誤，並把數字連結到真實決策。
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >finance</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >modelling</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/introduction-to-financial-modellingzh"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+            <li class="index-row">
+              <div class="row-top">
+                <h3>
+                  <a href="/blog/bfs-dfs-and-ucsen/">BFS, DFS, and UCS</a>
+                </h3>
+              </div>
+              <p class="row-desc">
+                Three graph-search strategies compared in practice, with
+                guidance on when to use each.
+              </p>
+              <p class="row-meta">
+                <span>2026-04-01</span>
+                <a href="/blog/bfs-dfs-and-ucszh/">繁體</a>
+                <a href="/blog/bfs-dfs-and-ucscn/">简体</a>
+                <a href="/blog/bfs-dfs-and-ucses/">ES</a>
+              </p>
+            </li>
+          </ul>
 
-              <!-- Frontend JS framework (Chinese Simplified, cn) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="cn"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
+          <h2 class="group-label" id="group-systems">Systems</h2>
+          <ul class="index-list">
+            <li class="index-row">
+              <div class="row-top">
+                <h3>
+                  <a href="/blog/simple-linux-commandsen/"
+                    >Simple Linux commands</a
                   >
-                    <a
-                      href="/blog/frontend-js-frameworkcn"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      选择前端 JavaScript 框架：原则与权衡
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    一份结构化的前端 JavaScript 框架选型指南，对比 React、Vue、Svelte、Angular，并讨论何时保留在纯 JavaScript 即可。
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >frontend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >framework</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/frontend-js-frameworkcn"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+                </h3>
+              </div>
+              <p class="row-desc">
+                A practical starter set of terminal commands for files,
+                processes, and system inspection.
+              </p>
+              <p class="row-meta">
+                <span>2026-04-01</span>
+                <a href="/blog/simple-linux-commandszh/">繁體</a>
+                <a href="/blog/simple-linux-commandscn/">简体</a>
+                <a href="/blog/simple-linux-commandses/">ES</a>
+              </p>
+            </li>
+          </ul>
 
-              <!-- Frontend JS framework (English, en) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="en"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
+          <h2 class="group-label" id="group-security">Security</h2>
+          <ul class="index-list">
+            <li class="index-row">
+              <div class="row-top">
+                <h3>
+                  <a href="/blog/cyber-security-roadmapen/"
+                    >Cybersecurity roadmap: beginner to practitioner</a
                   >
-                    <a
-                      href="/blog/frontend-js-frameworken"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      Choosing a Frontend JavaScript Framework: Principles and Trade-offs
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    A structured guide to choosing a frontend JavaScript framework, comparing React, Vue, Svelte, Angular, and knowing when plain JS is enough.
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >frontend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >framework</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/frontend-js-frameworken"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+                </h3>
+              </div>
+              <p class="row-desc">
+                A structured path from fundamentals to professional practice —
+                including ethics, scope, and lab habits.
+              </p>
+              <p class="row-meta">
+                <span>2026-03-31</span>
+                <a href="/blog/cyber-security-roadmapzh/">繁體</a>
+                <a href="/blog/cyber-security-roadmapcn/">简体</a>
+                <a href="/blog/cyber-security-roadmapes/">ES</a>
+              </p>
+            </li>
+          </ul>
 
-              <!-- Frontend JS framework (Spanish, es) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="es"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
+          <h2 class="group-label" id="group-ai">AI evaluation</h2>
+          <ul class="index-list">
+            <li class="index-row">
+              <div class="row-top">
+                <h3>
+                  <a href="/blog/wtf-is-a-benchmark-for-ai-modelsen/"
+                    >What is a benchmark for AI models?</a
                   >
-                    <a
-                      href="/blog/frontend-js-frameworkes"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      Elegir un framework de JavaScript para frontend: principios y compensaciones
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    Guía estructurada para elegir un framework de JavaScript para frontend, comparando React, Vue, Svelte, Angular y cuándo basta con JavaScript puro.
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >frontend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >framework</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/frontend-js-frameworkes"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
+                </h3>
+              </div>
+              <p class="row-desc">
+                How benchmarks are built, and how to read the scores without
+                being misled.
+              </p>
+              <p class="row-meta">
+                <span>2026-04-01</span>
+                <a href="/blog/wtf-is-a-benchmark-for-ai-modelszh/">繁體</a>
+                <a href="/blog/wtf-is-a-benchmark-for-ai-modelscn/">简体</a>
+                <a href="/blog/wtf-is-a-benchmark-for-ai-modelses/">ES</a>
+              </p>
+            </li>
+          </ul>
 
-              <!-- Frontend JS framework (Chinese Traditional, zh) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="zh"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
+          <h2 class="group-label" id="group-finance">Finance</h2>
+          <ul class="index-list">
+            <li class="index-row">
+              <div class="row-top">
+                <h3>
+                  <a href="/blog/introduction-to-financial-modellingen/"
+                    >Introduction to financial modelling</a
                   >
-                    <a
-                      href="/blog/frontend-js-frameworkzh"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      選擇前端 JavaScript 框架：原則與取捨
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    一份結構化的前端 JavaScript 框架選型指南，比較 React、Vue、Svelte、Angular，並說明何時其實只用純 JavaScript 已經足夠。
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >frontend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >framework</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/frontend-js-frameworkzh"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
-
-              <!-- Backend framework (Chinese Simplified, cn) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="cn"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
-                  >
-                    <a
-                      href="/blog/backend-frameworkcn"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      选择后端框架：实用评估标准与架构权衡
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    一篇关于后端框架选型的实用指南，从语言与生态、性能与运维到团队与迁移策略，帮助你在真实约束下做出更稳健的技术决策。
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >backend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >framework</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/backend-frameworkcn"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
-
-              <!-- Backend framework (English, en) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="en"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
-                  >
-                    <a
-                      href="/blog/backend-frameworken"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      Choosing a Backend Framework: Practical Criteria and Architecture Trade-offs
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    A practical guide to choosing a backend framework, balancing language and ecosystem, performance, operations, and team constraints for long-term maintainability.
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >backend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >framework</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/backend-frameworken"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
-
-              <!-- Backend framework (Spanish, es) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="es"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
-                  >
-                    <a
-                      href="/blog/backend-frameworkes"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      Elegir tu framework de backend: criterios pr&aacute;cticos y decisiones de arquitectura
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    Gu&iacute;a pr&aacute;ctica para elegir un framework de backend, equilibrando lenguaje, ecosistema, rendimiento, operaciones y equipo a largo plazo.
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >backend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >framework</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/backend-frameworkes"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
-
-              <!-- Backend framework (Chinese Traditional, zh) -->
-              <article
-                class="news-card bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden"
-                data-lang="zh"
-              >
-                <div class="aspect-video bg-gray-200 overflow-hidden">
-                </div>
-                <div class="p-6">
-                  <div class="mb-3">
-                    <span
-                      class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-3 py-1 rounded-full"
-                    ></span>
-                  </div>
-                  <h3
-                    class="text-xl font-bold mb-3 text-gray-800 line-clamp-2"
-                  >
-                    <a
-                      href="/blog/backend-frameworkzh"
-                      class="hover:text-blue-600 transition-colors"
-                    >
-                      選擇後端框架：實用評估準則與架構取捨
-                    </a>
-                  </h3>
-                  <p
-                    class="text-gray-600 text-sm line-clamp-3 mb-4"
-                  >
-                    一篇關於後端框架選型的實務文章，從語言與生態、效能與營運到團隊與遷移策略，協助你在真實限制下做出更穩健的技術決策。
-                  </p>
-                  <div
-                    class="flex items-center justify-between text-xs text-gray-500 mb-4"
-                  >
-                    <div class="flex items-center space-x-4">
-                      <span>📅 1/4/2026</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-wrap gap-1 mb-4">
-                    <span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >backend</span
-                    ><span
-                      class="bg-gray-100 text-gray-700 px-2 py-1 rounded text-xs"
-                      >framework</span
-                    >
-                    <span class="text-gray-500 text-xs px-2 py-1">+2</span>
-                  </div>
-                  <a
-                    href="/blog/backend-frameworkzh"
-                    class="inline-block w-full text-center bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-colors text-sm font-medium"
-                    >
-                    閱讀全文 →
-                  </a>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
+                </h3>
+              </div>
+              <p class="row-desc">
+                How to design spreadsheet models, avoid common errors, and
+                connect the numbers to real decisions.
+              </p>
+              <p class="row-meta">
+                <span>2026-04-01</span>
+                <a href="/blog/introduction-to-financial-modellingzh/">繁體</a>
+                <a href="/blog/introduction-to-financial-modellingcn/">简体</a>
+                <a href="/blog/introduction-to-financial-modellinges/">ES</a>
+              </p>
+            </li>
+          </ul>
+        </section>
+      </div>
     </main>
 
-    <script>
-      (function () {
-        var lang = (document.documentElement.lang || "").toLowerCase();
-        var chosen = null;
-
-        if (lang.startsWith("en")) {
-          chosen = "en";
-        } else if (lang.startsWith("es")) {
-          chosen = "es";
-        } else if (lang === "zh-cn") {
-          chosen = "cn";
-        } else if (lang.startsWith("zh")) {
-          chosen = "zh";
-        } else if (lang === "cn") {
-          chosen = "cn";
-        }
-
-        if (!chosen) return;
-
-        var cards = document.querySelectorAll(".news-card[data-lang]");
-        cards.forEach(function (card) {
-          if (card.getAttribute("data-lang") !== chosen) {
-            card.style.display = "none";
-          }
-        });
-      })();
-    </script>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 coolwg-dev</p>
+        <nav aria-label="Elsewhere">
+          <a
+            href="https://www.linkedin.com/in/colman-wong-396721231/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>

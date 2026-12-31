@@ -1,1 +1,70 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Post Title Here</title><meta name="description" content="Short description of this blog post."><meta name="keywords" content="blog, post"><meta property="og:image" content="/assets/images/blog-hero.webp"><link rel="stylesheet" href="/assets/styles.css"></head> <body>  <main class="container"> <header> <h1>Post Title Here</h1> <p>📅 YYYY-MM-DD · Language</p> </header> <article> <h2>Section Heading</h2> <p>Write your blog content here. Use standard HTML headings (<code>&lt;h2&gt;</code>, <code>&lt;h3&gt;</code>) and paragraphs (<code>&lt;p&gt;</code>) for structure.</p> <p>Additional paragraphs go here. You can also include <a href="#">links</a>, <strong>emphasis</strong>, and other basic HTML elements.</p> </article> <p> <a href="/blog">← Back to blog list</a> </p> </main>  </body></html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Post Title Here — coolwg-dev</title>
+    <meta name="description" content="Short description of this blog post." />
+    <link
+      rel="canonical"
+      href="https://coolwg-dev.github.io/blog/POST-FOLDER-NAME/"
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href="/">coolwg-dev</a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="/#work">Work</a>
+          <a href="/blog/">Writing</a>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="post">
+      <p class="crumbs"><a href="/blog/">← All writing</a></p>
+
+      <header class="post-header">
+        <h1>Post Title Here</h1>
+        <p class="post-meta">YYYY-MM-DD · English</p>
+      </header>
+
+      <article class="prose">
+        <h2>Section heading</h2>
+        <p>
+          Write the post here using plain <code>&lt;h2&gt;</code>,
+          <code>&lt;h3&gt;</code>, <code>&lt;p&gt;</code>, lists, and tables —
+          the shared stylesheet styles all of them.
+        </p>
+        <p>
+          Keep the language suffix in the folder name
+          (<code>en</code>, <code>zh</code>, <code>cn</code>, <code>es</code>)
+          consistent with the <code>lang</code> attribute and the meta line
+          above, and link the new post from the index in
+          <code>docs/blog/index.html</code>.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 coolwg-dev</p>
+        <nav aria-label="Elsewhere">
+          <a
+            href="https://www.linkedin.com/in/colman-wong-396721231/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

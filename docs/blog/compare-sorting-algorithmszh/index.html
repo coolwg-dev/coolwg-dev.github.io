@@ -1,5 +1,23 @@
-<!DOCTYPE html><html lang="zh-HK"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>排序演算法比較：直覺、複雜度與實務選擇</title><meta name="description" content="一篇針對常見排序演算法的實務比較，說明時間複雜度、記憶體使用、穩定性，以及在真實專案中如何選擇。"><meta name="keywords" content="排序演算法, 演算法分析, 時間複雜度, 快速排序, 合併排序, 堆排序"><link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>  <main class="container mx-auto px-4 py-12 prose max-w-3xl"> <header class="mb-8"> <h1 class="text-4xl font-bold mb-4">排序演算法比較：直覺、複雜度與實務選擇</h1> <p class="text-gray-500 text-sm">
-📅 2026-04-01 </p> </header> <article class="prose prose-slate max-w-none"> 
+<!DOCTYPE html><html lang="zh-HK"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>排序演算法比較：直覺、複雜度與實務選擇</title><meta name="description" content="一篇針對常見排序演算法的實務比較，說明時間複雜度、記憶體使用、穩定性，以及在真實專案中如何選擇。"><meta name="keywords" content="排序演算法, 演算法分析, 時間複雜度, 快速排序, 合併排序, 堆排序"><link rel="canonical" href="https://coolwg-dev.github.io/blog/compare-sorting-algorithmszh/" />
+    <link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href="/">coolwg-dev</a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="/#work">Work</a>
+          <a href="/blog/">Writing</a>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+      <main id="main" class="post"> <p class="crumbs"><a href="/blog/">← All writing</a></p>
+      <header class="post-header">
+        <h1>排序演算法比較：直覺、複雜度與實務選擇</h1>
+        <p class="post-meta">2026-04-01 · 繁體中文</p>
+      </header> <article class="prose"> 
 <h2>第一部分 —— 為何排序依然關鍵</h2>
 
 <p>在需要處理大量資料的系統中，排序幾乎無所不在。資料庫使用排序來建立索引與加速查詢，分析流程會在分組與統計前對資料做排序，日常應用中的排行榜、搜尋結果與推薦清單也都依賴高效的排序結果。由於排序往往位於資料管線的關鍵路徑上，選擇不同演算法，會直接反映在延遲與資源消耗上。</p>
@@ -67,4 +85,17 @@
 <p>排序演算法之所以在計算機科學中長盛不衰，是因為它們濃縮了理論保證與實務表現之間的拉鋸。對多數日常開發情境而言，最安全的選擇幾乎永遠是使用語言本身提供的排序函式，並信任其背後經過多年打磨的混合演算法。當你需要更細緻地分析效能時，分辨二次時間演算法、O(n log n) 演算法與專門的近線性技術，能為溝通權衡與設計實驗提供清楚的語言。</p>
 
 <p>若想更深入了解，可以參考《Introduction to Algorithms》與 Robert Sedgewick 等人的演算法著作，這些資料提供了對各種排序方法的嚴謹分析與實驗比較。基於實際業務資料建立小型基準測試，通常是判斷某個情境中適合採用哪一種排序演算法的最直接方式。</p>
- </article> <p class="mt-12"> <a href="/blog" class="text-blue-600 hover:text-blue-800">← 返回博客列表</a> </p> </main>  </body></html>
+ </article>
+    </main>  
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 coolwg-dev</p>
+        <nav aria-label="Elsewhere">
+          <a href="https://www.linkedin.com/in/colman-wong-396721231/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body></html>

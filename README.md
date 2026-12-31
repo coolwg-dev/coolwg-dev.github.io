@@ -1,60 +1,73 @@
 # coolwg-dev.github.io
 
-Static GitHub Pages site for the `coolwg-dev` organization.
+Static GitHub Pages site for the `coolwg-dev` organization — pure HTML and CSS,
+no build step, no JavaScript required by any page.
 
-This repository now serves a **pure static site** from the `docs/` folder using only HTML, CSS, and (optionally) a small Node script for sitemap generation. No Astro or other frontend frameworks are used.
+## Design system
+
+All styling lives in `docs/assets/styles.css` ("ledger & ink" theme):
+a flat paper background, ink text, hairline rules, and one functional accent
+(deep ledger green). Headings use self-hosted Fraunces
+(`docs/assets/fonts/fraunces-latin-var.woff2`); body text is the system stack
+at 17px; dates, tickers, and code use the system mono stack.
+
+Checked contrast pairs (WCAG): `#1C1B18` on `#FAF9F7` 16.0:1 · `#57544D` on
+`#FAF9F7` 7.2:1 · `#1F6B45` on `#FAF9F7` 6.1:1 · white on `#1F6B45` 6.4:1.
+
+Shared page chrome (skip link, header nav, footer) is duplicated markup on
+every page — copy it from `docs/blog/_post-template.html` when creating a page.
 
 ## Quick start — preview locally
 
-For quick checks, you can serve the `docs/` folder locally using a simple HTTP server from the repository root:
+Serve the `docs/` folder from the repository root:
 
 - **Python** (built-in): `python -m http.server 8000`
 - **Node.js** (http-server): `npx http-server -p 8000`
 
-Then open http://localhost:8000/docs/ in your browser to view the site.
-
-Alternatively, you can `cd docs` and run the same commands there, then open http://localhost:8000/.
+Then open http://localhost:8000/docs/ (or `cd docs` and open
+http://localhost:8000/).
 
 ## Deploy
 
-GitHub Pages should be configured to publish from the `docs/` directory on the `main` branch. Push changes to `main`, and the site will deploy automatically (once Pages is enabled in the repository settings).
+`.github/workflows/deploy.yml` publishes `docs/` to the `gh-pages` branch on
+every push to `main`. `docs/.nojekyll` is created by the workflow.
 
-## Project Structure (static site)
+## Project structure
 
-- `docs/index.html` — main landing page
-- `docs/blog/index.html` — blog index page with links to all posts
-- `docs/blog/*/index.html` — individual blog posts (one folder per post)
-- `docs/blog/_post-template.html` — copy-and-edit template for creating new blog posts
-- `docs/assets/styles.css` — shared site styling
-- `docs/assets/images/` — image assets
-- `docs/assets/blog/` — blog-specific images (e.g., cover graphics)
-- `robots.txt` — crawler directives
-- `sitemap.xml` — sitemap (can be regenerated with the script below)
-- `scripts/generate-sitemap.js` — helper to create `sitemap.xml` from HTML files under `docs/`
+- `docs/index.html` — home page (work + writing index, typographic rows)
+- `docs/blog/index.html` — writing index, grouped by topic, all languages linked
+- `docs/blog/<slug><lang>/index.html` — one folder per post per language
+  (`en`, `es`, `cn` = Simplified Chinese, `zh` = Traditional Chinese)
+- `docs/blog/_post-template.html` — copy-and-edit template for new posts
+- `docs/finance/hk-equity-tti/` — equity-research case study (HTML + PDFs;
+  Python model in [financial-modelling](https://github.com/coolwg-dev/financial-modelling))
+- `docs/assets/styles.css` — the entire design system
+- `docs/assets/fonts/` — self-hosted Fraunces (latin, variable weight)
+- `docs/robots.txt`, `docs/sitemap.xml` — served at the site root by Pages
 
 ## Adding a new blog post
 
-1. Create a new folder under `docs/blog/`, for example `docs/blog/my-new-post/`.
-2. Copy the template file:
-	- `docs/blog/_post-template.html` → `docs/blog/my-new-post/index.html`
-3. Edit `docs/blog/my-new-post/index.html`:
-	- Update the `<title>` in the `<head>`.
-	- Update the `<meta name="description">` (and optionally `keywords` and `og:image`).
-	- Update the `<h1>` and the date / language line in the `<header>`.
-	- Replace the placeholder `<article>` content with your actual HTML content.
-4. Update the blog index at `docs/blog/index.html`:
-	- Add a new entry that links to `/blog/my-new-post/` and includes title, date, and a short 1–2 sentence excerpt.
+1. Create a folder under `docs/blog/` named `<topic><lang>`, e.g.
+   `docs/blog/my-new-posten/`.
+2. Copy `docs/blog/_post-template.html` → `docs/blog/my-new-posten/index.html`.
+3. Edit the new file:
+   - `<title>`, `<meta name="description">`, and the canonical URL
+   - `<html lang="…">` and the language label in the post meta line
+     (`en` / `es` / `zh-CN` / `zh-HK`)
+   - the `<h1>`, date, and `<article>` content
+4. Add a row for the new post to `docs/blog/index.html` (grouped by topic),
+   including the links to its other-language versions.
+5. Run `node scripts/generate-sitemap.js`.
 
-All changes are manual edits to HTML files; no build step is required.
+To translate an existing post, create `<topic><other-lang>/index.html` from the
+same template and link both directions from the index.
 
-## Generating sitemap.xml
+## Scripts
 
-A small Node.js script is included to generate `sitemap.xml` automatically. Run it from the repository root:
-
-```bash
-node scripts/generate-sitemap.js
-```
-
-The script scans `.html` files under the `docs/` directory, uses file modification times for `<lastmod>`, and writes `sitemap.xml` at the repo root.
-
-
+- `node scripts/generate-sitemap.js` — regenerate `docs/sitemap.xml`
+  (scans `docs/` for HTML files; skips `_post-template.html` and Google
+  verification stubs)
+- `node scripts/check-links.js` — verify that every internal link and asset
+  reference resolves to a real file
+- `node scripts/normalize-posts.js` — one-off migration tool (already run);
+  kept for reference

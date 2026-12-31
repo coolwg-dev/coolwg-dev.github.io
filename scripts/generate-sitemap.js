@@ -8,7 +8,12 @@ const ROOT_DIR = path.join(process.cwd(), 'docs');
 const OUTPUT = path.join(ROOT_DIR, 'sitemap.xml');
 
 function isHtml(file) {
-  return file.toLowerCase().endsWith('.html');
+  const name = file.toLowerCase();
+  if (!name.endsWith('.html')) return false;
+  // Never list editing templates or verification stubs in the sitemap
+  if (name.includes('_post-template')) return false;
+  if (/google[a-f0-9]+\.html$/.test(name)) return false;
+  return true;
 }
 
 function walkDir(dir, fileList = []) {

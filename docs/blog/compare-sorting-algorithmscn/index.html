@@ -1,5 +1,23 @@
-<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>排序算法对比：直觉、复杂度与实践选择</title><meta name="description" content="一篇对常见排序算法的实用对比，讲解时间复杂度、内存占用、稳定性以及在真实项目中如何选择。"><meta name="keywords" content="排序算法, 算法分析, 时间复杂度, 快速排序, 归并排序, 堆排序"><link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>  <main class="container mx-auto px-4 py-12 prose max-w-3xl"> <header class="mb-8"> <h1 class="text-4xl font-bold mb-4">排序算法对比：直觉、复杂度与实践选择</h1> <p class="text-gray-500 text-sm">
-📅 2026-04-01 </p> </header> <article class="prose prose-slate max-w-none"> 
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>排序算法对比：直觉、复杂度与实践选择</title><meta name="description" content="一篇对常见排序算法的实用对比，讲解时间复杂度、内存占用、稳定性以及在真实项目中如何选择。"><meta name="keywords" content="排序算法, 算法分析, 时间复杂度, 快速排序, 归并排序, 堆排序"><link rel="canonical" href="https://coolwg-dev.github.io/blog/compare-sorting-algorithmscn/" />
+    <link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head> <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href="/">coolwg-dev</a>
+        <nav class="site-nav" aria-label="Site">
+          <a href="/#work">Work</a>
+          <a href="/blog/">Writing</a>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+      <main id="main" class="post"> <p class="crumbs"><a href="/blog/">← All writing</a></p>
+      <header class="post-header">
+        <h1>排序算法对比：直觉、复杂度与实践选择</h1>
+        <p class="post-meta">2026-04-01 · 简体中文</p>
+      </header> <article class="prose"> 
 <h2>第一部分 —— 为什么排序仍然重要</h2>
 
 <p>在几乎所有需要处理数据的系统中，排序都是基础操作之一。数据库使用排序来构建索引，分析流水线在分组与聚合前会进行排序，搜索结果、排行榜以及推荐列表也都依赖高效的排序结果。因为排序经常出现在关键路径上，所以选择哪种算法，直接影响到系统的响应时间与资源占用。</p>
@@ -67,4 +85,17 @@
 <p>排序算法之所以在计算机科学中占据重要位置，是因为它们浓缩了“理论保证”与“实践表现”之间的张力。对于大多数日常开发场景，最安全的做法是直接调用语言自带的排序函数，并信任其中经过多年打磨的混合算法。当你需要更细致地分析性能时，区分二次时间算法、O(n log n) 算法与专门的近线性时间技术，可以为评估权衡与设计实验提供清晰的语言。</p>
 
 <p>如果希望进一步深入，可以参考《Introduction to Algorithms》以及 Robert Sedgewick 等人的算法著作，这些资料提供了对排序方法的严谨分析与实验比较。基于自己业务数据搭建小型基准测试，往往是判断某个场景下应选用哪种排序算法的最直接方式。</p>
- </article> <p class="mt-12"> <a href="/blog" class="text-blue-600 hover:text-blue-800">← 返回博客列表</a> </p> </main>  </body></html>
+ </article>
+    </main>  
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 coolwg-dev</p>
+        <nav aria-label="Elsewhere">
+          <a href="https://www.linkedin.com/in/colman-wong-396721231/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/coolwg-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body></html>
